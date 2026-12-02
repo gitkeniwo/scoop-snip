@@ -1,14 +1,14 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
     "##": "Rendered by the release workflow into the gitkeniwo/scoop-snip bucket.",
-    "version": "0.6.4",
+    "version": "0.7.0",
     "description": "Filesystem-native snippet library and agent-friendly CLI",
     "homepage": "https://github.com/gitkeniwo/snip",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gitkeniwo/snip/releases/download/v0.6.4/snip-x86_64-pc-windows-msvc.zip",
-            "hash": "7510f8242ea698311ea43a911054a8441a1edbadddc635be4b7ba28730bd02d3"
+            "url": "https://github.com/gitkeniwo/snip/releases/download/v0.7.0/snip-x86_64-pc-windows-msvc.zip",
+            "hash": "330a4b5a49a05ca0fa5d788cbd2357f4638302ea4f0f4009f3a1c23bee7dd4cc"
         }
     },
     "bin": "snip.exe",
